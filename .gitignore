@@ -1,0 +1,6 @@
+# Ignore build & cache files
+FRONTEND/.next/
+FRONTEND/node_modules/
+BACKEND/venv/
+__pycache__/
+*.pyc

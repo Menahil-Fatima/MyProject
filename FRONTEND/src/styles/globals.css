@@ -1,0 +1,318 @@
+html, body, #__next {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b1220;
+  color: #e8eefc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(70, 110, 255, 0.18), transparent 28%),
+    radial-gradient(circle at top right, rgba(0, 200, 255, 0.12), transparent 24%),
+    linear-gradient(180deg, #09111f 0%, #0b1220 100%);
+  padding: 32px 16px 60px;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.hero {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.heroTitle {
+  margin: 0 0 10px;
+  font-size: 34px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.heroSubtext {
+  margin: 0 auto;
+  max-width: 760px;
+  color: #b9c6e2;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.card {
+  background: rgba(17, 26, 46, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 20px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(10px);
+}
+
+.sectionTitle {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.subTitle {
+  margin: 0 0 14px;
+  font-size: 18px;
+}
+
+.muted {
+  margin: 0 0 18px;
+  color: #b7c4de;
+}
+
+.uploadBox {
+  display: block;
+  border: 2px dashed rgba(125, 159, 255, 0.5);
+  border-radius: 18px;
+  padding: 24px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-bottom: 16px;
+}
+
+.uploadBox:hover {
+  border-color: rgba(125, 159, 255, 0.9);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.uploadInner {
+  text-align: center;
+}
+
+.uploadIcon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.uploadText {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.uploadSubtext {
+  font-size: 14px;
+  color: #aab9d8;
+}
+
+.fileInfo {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+.primaryButton {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 14px 18px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(90deg, #4e7bff, #1cc8ff);
+  color: white;
+}
+
+.primaryButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.loaderWrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 4px solid rgba(255,255,255,0.2);
+  border-top-color: #67d4ff;
+  animation: spin 1s linear infinite;
+}
+
+.loaderText {
+  margin: 0;
+  font-weight: 700;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.stepList,
+.stepsCard {
+  margin-top: 8px;
+}
+
+.stepRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 9px 0;
+  color: #d6e1f5;
+}
+
+.stepDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #66b5ff;
+  flex-shrink: 0;
+}
+
+.doneDot {
+  background: #43d17e;
+}
+
+.resultHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.badge {
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.badgeSafe {
+  background: rgba(67, 209, 126, 0.15);
+  color: #80f0aa;
+  border: 1px solid rgba(67, 209, 126, 0.35);
+}
+
+.badgeDanger {
+  background: rgba(255, 89, 89, 0.15);
+  color: #ff8f8f;
+  border: 1px solid rgba(255, 89, 89, 0.35);
+}
+
+.resultGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.metricBox {
+  background: rgba(255,255,255,0.04);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.metricLabel {
+  color: #aebcda;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.metricValue {
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.smallMetric {
+  font-size: 18px;
+}
+
+.dangerWrap,
+.similarityWrap,
+.imagePreviewCard,
+.stepsCard {
+  margin-top: 18px;
+  background: rgba(255,255,255,0.03);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.barGroup {
+  margin-bottom: 14px;
+}
+
+.barLabelRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.familyName {
+  text-transform: capitalize;
+  color: #dce6fb;
+}
+
+.familyPercent {
+  color: #9fd8ff;
+  font-weight: 700;
+}
+
+.barTrack {
+  width: 100%;
+  height: 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #4d7bff, #33d6ff);
+}
+
+.previewImage {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: #000;
+}
+
+.errorCard {
+  border: 1px solid rgba(255, 95, 95, 0.4);
+  color: #ffd0d0;
+}
+
+@media (max-width: 700px) {
+  .heroTitle {
+    font-size: 28px;
+  }
+
+  .resultGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .resultHeader {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
